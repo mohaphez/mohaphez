@@ -25,7 +25,7 @@
 
 
 ![Hessam's github stats](https://github-readme-stats.vercel.app/api?username=mohaphez&show_icons=true&hide_border=true)&nbsp;&nbsp;
-![Hessam's Language stats](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=mohaphez&layout=compact&langs_count=8&hide_border=true)
+![Hessam's Language stats](https://github-readme-stats.vercel.app/api/top-langs/?username=mohaphez&layout=compact&langs_count=8&hide_border=true)
 &nbsp;&nbsp;
 <p align="center"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mohaphez&hide_border=true" alt="mohaphez" /></p>
 <br />
